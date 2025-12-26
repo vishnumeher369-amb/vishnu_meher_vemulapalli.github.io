@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vishnu Meher Vemulapalli - Research Portfolio</title>
+    <style>
+        /* CSS Styles: Clean, Academic, Responsive */
+        body {
+            font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 50px;
+            background-color: #fafafa;
+        }
+
+        /* --- Sidebar (Left Column) --- */
+        aside {
+            flex: 1;
+            min-width: 250px;
+            max-width: 300px;
+            text-align: center;
+        }
+
+        aside img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 20px;
+            border: 4px solid white;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            font-size: 26px;
+            margin: 10px 0 5px 0;
+            font-weight: 700;
+            color: #2c3e50;
+        }
+
+        .affiliation {
+            font-size: 16px;
+            color: #666;
+            margin-bottom: 25px;
+            font-weight: 500;
+        }
+
+        .social-links {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .social-links a {
+            color: #3498db;
+            text-decoration: none;
+            font-size: 15px;
+            padding: 5px;
+            border-radius: 4px;
+            transition: background 0.2s;
+        }
+
+        .social-links a:hover {
+            background-color: #eaf6ff;
+            text-decoration: underline;
+        }
+
+        /* --- Main Content (Right Column) --- */
+        main {
+            flex: 2;
+            min-width: 300px;
+        }
+
+        h2 {
+            font-size: 22px;
+            border-bottom: 2px solid #eaeaea;
+            padding-bottom: 10px;
+            margin-top: 40px;
+            margin-bottom: 25px;
+            color: #2c3e50;
+            font-weight: 600;
+        }
+
+        h2:first-of-type {
+            margin-top: 0;
+        }
+
+        /* --- Publication Item Styling --- */
+        .paper {
+            margin-bottom: 30px;
+            padding-left: 20px;
+            border-left: 3px solid #e0e0e0;
+            transition: border-color 0.3s;
+        }
+
+        .paper:hover {
+            border-left-color: #3498db;
+        }
+
+        .paper-title {
+            font-weight: 700;
+            color: #2c3e50;
+            text-decoration: none;
+            font-size: 18px;
+            display: block;
+            margin-bottom: 6px;
+            line-height: 1.4;
+        }
+
+        .paper-title:hover {
+            color: #3498db;
+        }
+
+        .paper-authors {
+            font-size: 15px;
+            color: #555;
+            margin-bottom: 6px;
+        }
+
+        .highlight {
+            color: #000;
+            font-weight: 700;
+            text-decoration: underline; 
+        }
+
+        .paper-venue {
+            font-style: italic;
+            color: #7f8c8d;
+            font-size: 14px;
+            margin-bottom: 8px;
+        }
+
+        .paper-links a {
+            display: inline-block;
+            font-size: 12px;
+            font-weight: bold;
+            text-transform: uppercase;
+            color: #3498db;
+            text-decoration: none;
+            border: 1px solid #3498db;
+            padding: 2px 8px;
+            border-radius: 4px;
+            margin-right: 8px;
+            transition: all 0.2s;
+        }
+
+        .paper-links a:hover {
+            background-color: #3498db;
+            color: white;
+        }
+
+        /* --- Book Section Styling --- */
+        .book-card {
+            display: flex;
+            gap: 20px;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            border: 1px solid #eee;
+            align-items: start;
+        }
+
+        .book-cover {
+            width: 100px;
+            height: auto;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+            border-radius: 2px;
+        }
+
+        .book-details h3 {
+            margin: 0 0 8px 0;
+            font-size: 18px;
+            color: #2c3e50;
+        }
+
+        .book-desc {
+            font-size: 14px;
+            color: #555;
+            margin-bottom: 15px;
+            line-height: 1.5;
+        }
+
+        .amazon-btn {
+            display: inline-block;
+            background-color: #FF9900; /* Amazon Orange */
+            color: #232F3E; /* Amazon Dark Blue text */
+            padding: 8px 16px;
+            border-radius: 4px;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: bold;
+            transition: background 0.2s;
+        }
+
+        .amazon-btn:hover {
+            background-color: #ffad33;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            body {
+                flex-direction: column;
+                padding: 20px;
+            }
+            aside {
+                max-width: 100%;
+                border-bottom: 1px solid #eee;
+                padding-bottom: 30px;
+            }
+            .book-card {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <aside>
+        <img src="your-photo.jpg" alt="Vishnu Meher Vemulapalli">
+        
+        <h1>Vishnu Meher Vemulapalli</h1>
+        <div class="affiliation">
+            Research Scholar (CSE)<br>
+            IIITDM Kurnool
+        </div>
+
+    </aside>
+
+    <main>
+        
+        <section>
+            <h2>About Me</h2>
+            <p>
+                I am a Research Scholar in the Department of Computer Science and Engineering at the 
+                <a href="https://iiitk.ac.in/" style="color:#3498db; text-decoration:none;">Indian Institute of Information Technology Design and Manufacturing (IIITDM), Kurnool</a>.
+            </p>
+            <p>
+                My research interests lie at the intersection of <strong>Computer Vision, Pattern Recognition, and Machine Learning</strong>. 
+                I am currently focused on solving problems related to class imbalance in deep learning, specifically utilizing intensity-based 
+                approaches and generative adversarial networks (GANs) to improve classification performance on rare classes.
+            </p>
+        </section>
+
+        <section>
+            <h2>Selected Publications</h2>
+
+            <div class="paper">
+                <a href="https://link.springer.com/article/10.1007/s11042-024-19266-9" class="paper-title" target="_blank">
+                    An intensity-based deep approach to mitigate step-imbalance problem under extreme paucity of images from rare classes
+                </a>
+                <div class="paper-authors">
+                    <span class="highlight">Vishnu Meher Vemulapalli</span>, Shounak Chakraborty, Sathya Babu Korra
+                </div>
+                <div class="paper-venue">
+                    Multimedia Tools and Applications, Springer (2024)
+                </div>
+                <div class="paper-links">
+                    <a href="https://link.springer.com/article/10.1007/s11042-024-19266-9" target="_blank">Link</a>
+                </div>
+            </div>
+
+            <div class="paper">
+                <a href="https://www.researchgate.net/publication/397976431_XAI-Driven_Analysis_for_Handling_Pixel_Imbalance_in_Semantic_Segmentation_of_Aerial_Images_with_Region-Based_Augmentation" class="paper-title" target="_blank">
+                    XAI-Driven Analysis for Handling Pixel Imbalance in Semantic Segmentation of Aerial Images with Region-Based Augmentation
+                </a>
+                <div class="paper-authors">
+                    <span class="highlight">Vishnu Meher Vemulapalli</span>, et al.
+                </div>
+                <div class="paper-venue">
+                    ResearchGate (2025)
+                </div>
+                <div class="paper-links">
+                    <a href="https://www.researchgate.net/publication/397976431_XAI-Driven_Analysis_for_Handling_Pixel_Imbalance_in_Semantic_Segmentation_of_Aerial_Images_with_Region-Based_Augmentation" target="_blank">View Paper</a>
+                </div>
+            </div>
+
+            <div class="paper">
+                <a href="https://www.researchgate.net/publication/399061128_A_Resilient_Attention-Based_Architecture_With_Hybrid_Loss_for_Glacier_Mapping" class="paper-title" target="_blank">
+                    A Resilient Attention-Based Architecture With Hybrid Loss for Glacier Mapping
+                </a>
+                <div class="paper-authors">
+                    <span class="highlight">Vishnu Meher Vemulapalli</span>, et al.
+                </div>
+                <div class="paper-venue">
+                    ResearchGate (2025)
+                </div>
+                <div class="paper-links">
+                    <a href="https://www.researchgate.net/publication/399061128_A_Resilient_Attention-Based_Architecture_With_Hybrid_Loss_for_Glacier_Mapping" target="_blank">View Paper</a>
+                </div>
+            </div>
+
+        </section>
+
+        <section>
+            <h2>Books</h2>
+            
+            <div class="book-card">
+                <img src="https://m.media-amazon.com/images/I/41N0NygWgcL._SY445_SX342_QL70_ML2_.jpg" alt="Book Cover" class="book-cover">
+                
+                <div class="book-details">
+                    <h3>My Favorite Stories from the Literature of Meher Baba</h3>
+                    <div class="paper-authors" style="margin-bottom:10px;">
+                        By <span class="highlight">Vishnu Meher Vemulapalli</span>
+                    </div>
+                    <p class="book-desc">
+                        A collection of seven stories from Meher Baba’s literature and those close to Him, selected for their timeless truths and ability to touch the heart.
+                    </p>
+                    <a href="https://a.co/d/6qeBpAO" target="_blank" class="amazon-btn">
+                        View on Amazon
+                    </a>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+</body>
+</html>
